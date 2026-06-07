@@ -1,0 +1,80 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.Python
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+MANIFEST
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- 가상환경 ---
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- 모델 가중치 (ultralytics 가 자동 다운로드) ---
+*.pt
+*.onnx
+*.engine
+*.tflite
+
+# --- Whisper / HuggingFace 캐시 ---
+.cache/
+.huggingface/
+*.bin
+
+# --- 빌드/임시 파일 ---
+*.log
+*.tmp
+*.bak
+*.orig
+
+# --- Arduino / PlatformIO 빌드 산출물 ---
+.pio/
+.pioenvs/
+.piolibdeps/
+*.elf
+*.hex
+*.bin
+build/
+
+# --- 사용자 환경설정 ---
+.env
+.env.local
+
+# --- 캡처/녹화 파일 (커밋 안 함) ---
+*.mp4
+*.avi
+*.wav
+captured_*.png
+captured_*.jpg
